@@ -30,7 +30,7 @@ h3. Latentcy-insensitive Channel
 
 (source:trunk/modules/leap/build-support/build-pipelines/stages/li_module/liChannel.py)
 
-LEAP programs currently uses the [[soft_connections| SoftConnections]] syntax to describe latency-insensitive channels. Latency-insensitive channels guarantee in-order, FIFO delivery, but do not specify an implementation.  Rather this implementation is chosen by the compiler at compile time.  Implementation could be as simple as a register, but could be as complicated as a FIFO spanning multiple chips and involving software management layers.  
+LEAP programs currently uses the [[ SoftConnections|soft_connections]] syntax to describe latency-insensitive channels. Latency-insensitive channels guarantee in-order, FIFO delivery, but do not specify an implementation.  Rather this implementation is chosen by the compiler at compile time.  Implementation could be as simple as a register, but could be as complicated as a FIFO spanning multiple chips and involving software management layers.  
 
 h3. Latentcy-insensitive Chain
 

@@ -2,4 +2,4 @@ h1. Troubleshooting
 
 The following sub-pages cover various known issues.
 
-* [[Xilinx_Troubleshooting | Xilinx Tool Issues]]   
+* [[ Xilinx Tool Issues|Xilinx_Troubleshooting ]]   

@@ -25,7 +25,7 @@ endplatform
 
 In this environment there are three FPGAs platforms connected in a linear arrangement (FPGA0 <-> FPGA2 <-> FPGA1) in which the central FPGA has a communication link with the other FPGAs.  
 
-Each platform contains a description of its service set, the [[awb:Apm_file|APM file]] listed in quotations, and a set of connections to other FPGAs in the environment.  The connection set is denoted using the arrow (@<-@ and @->@) notation using the form: 
+Each platform contains a description of its service set, the [[APM file|awb:Apm_file]] listed in quotations, and a set of connections to other FPGAs in the environment.  The connection set is denoted using the arrow (@<-@ and @->@) notation using the form: 
 
 _platform [<-|->] driver;_
 

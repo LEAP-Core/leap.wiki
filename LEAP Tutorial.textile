@@ -23,7 +23,7 @@ This space intentionally left blank.
 
 h2. Installing LEAP
 
-The first step in installing LEAP is installing [[awb:|AWB]].  AWB is a build management system, which LEAP uses to organize user projects. Once AWB is installed, you can proceed to checkout the core LEAP libraries:
+The first step in installing LEAP is installing [[AWB|awb:]].  AWB is a build management system, which LEAP uses to organize user projects. Once AWB is installed, you can proceed to checkout the core LEAP libraries:
 
 <pre>
 awb-shell create workspace tutorial

@@ -1,6 +1,6 @@
 h1. RRR
 
-Communications between host and FPGA have traditionally been difficult both hard to implement and difficult to port between FPGA plaforms.  LEAP attempts to abstract this communication through the Remote Request-Response (RRR) interface.  RRR consists of a user-defined interface which is elaborated at LEAP compilation time to a set of C++ and Bluespec interface files.  These interfaces are layered on top of an abstract host-FPGA [[Physical Channel | physical channel]].
+Communications between host and FPGA have traditionally been difficult both hard to implement and difficult to port between FPGA plaforms.  LEAP attempts to abstract this communication through the Remote Request-Response (RRR) interface.  RRR consists of a user-defined interface which is elaborated at LEAP compilation time to a set of C++ and Bluespec interface files.  These interfaces are layered on top of an abstract host-FPGA [[ physical channel|Physical Channel ]].
 
 In this tutorial, we will examine the programmer interface to RRR using the [[STDIO]] service as an example. STDIO uses RRR to allow hardware to make use of the software-side STDIO library.  The code samples shown below are actual examples used in LEAP source, or produced by the RRR compiler.  To reduce the burden of understanding, some parts of the code have been removed.  Excisions are denoted by @...@.
 
@@ -139,7 +139,7 @@ The @Sync@ method is a blocking call. Note the use of the dummy argument.
 
 h2. FPGA-side interface
 
-RRR produces hardware-side interfaces in the form of Bluespec System Verilog modules, which make use of [[soft_connections| SoftConnections]].  As a result, hardware clients and servers may be instantiated anywhere in a user design, without affecting the user interfaces. Client and server interfaces may be instantiated inside the same code. Methods on hardware clients and servers are split-phase, reflecting the non-atomicity of transporting data to and from the host. 
+RRR produces hardware-side interfaces in the form of Bluespec System Verilog modules, which make use of [[ SoftConnections|soft_connections]].  As a result, hardware clients and servers may be instantiated anywhere in a user design, without affecting the user interfaces. Client and server interfaces may be instantiated inside the same code. Methods on hardware clients and servers are split-phase, reflecting the non-atomicity of transporting data to and from the host. 
 
 <pre>
 `include "awb/rrr/client_stub_STDIO.bsh" // Include generated RRR header 
@@ -193,5 +193,5 @@ RRR is conceptually the leaf node of a communications hierarchy which serves to 
 
 h2. Errata
 
-The RRR parser is quite finicky.  Care should be taken to reproduce syntax declarations as they appear above.  Future releases of LEAP will continue to support RRR. However, it is planned that [[soft_connections| SoftConnections]] will eventually replace RRR as the preferred means of communicating with software. 
+The RRR parser is quite finicky.  Care should be taken to reproduce syntax declarations as they appear above.  Future releases of LEAP will continue to support RRR. However, it is planned that [[ SoftConnections|soft_connections]] will eventually replace RRR as the preferred means of communicating with software. 
 RRR routines are not thread safe.  When utilizing multiple threads and RRR, the programmer must make use of a thread-safe primitive like @GAsyncQueue@.

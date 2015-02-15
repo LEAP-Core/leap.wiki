@@ -4,5 +4,5 @@ As with all AWB-based projects the build process for a LEAP design involves a co
 
 h2. Static Parameters
 
-Awb builds support the notion of static, build-time, parameters. These parameters are specified in a modules .awb file with the %param directive. More details are [[static parameters|here]].
+Awb builds support the notion of static, build-time, parameters. These parameters are specified in a modules .awb file with the %param directive. More details are [[here|static parameters]].
 

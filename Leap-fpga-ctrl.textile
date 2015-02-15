@@ -37,13 +37,13 @@ The FPGA has been reserved by a user for exclusive use.  This exclusivity is enf
  
 h3. PROGRAM
 
-The FPGA is transient state in which it may be programmed by the user program. At programming time, the programming script makes use of @leap-fpga-ctrl@ to obtain information about how to program the FPGA.  The [[Leap-fpga-ctrl#Files|config]] file contains a field @prog_cable_id@ which describes the device serial number. Information on finding device serial numbers is [[Device Serial Numbers | here]]. 
+The FPGA is transient state in which it may be programmed by the user program. At programming time, the programming script makes use of @leap-fpga-ctrl@ to obtain information about how to program the FPGA.  The [[config|Leap-fpga-ctrl#Files]] file contains a field @prog_cable_id@ which describes the device serial number. Information on finding device serial numbers is [[ here|Device Serial Numbers ]]. 
 
 h3. INACTIVE
 
 LEAP supports programmers which run on multiple platforms. Since loading programs on multiple platforms requires some form of distributed coordination at programming time. Thus, LEAP programs require some mechanism to place programmed into a known state. 
 
-Since deactivating a platform sometimes requires the support of platform device drivers, @leap-fpga-ctrl@ provides an interface by which programmers may supply the driver interface to their specific drivers.  If a platform in the [[Leap-fpga-ctrl#Files|config]] file supplies a @script@, @leap-fpga-ctrl@ will inform the programmer, so that the programmer may take appropriate actions after programming the FPGA.  The platform script supplies an executable interface for programming, activating, and deactivating the platform.  
+Since deactivating a platform sometimes requires the support of platform device drivers, @leap-fpga-ctrl@ provides an interface by which programmers may supply the driver interface to their specific drivers.  If a platform in the [[config|Leap-fpga-ctrl#Files]] file supplies a @script@, @leap-fpga-ctrl@ will inform the programmer, so that the programmer may take appropriate actions after programming the FPGA.  The platform script supplies an executable interface for programming, activating, and deactivating the platform.  
 
 h3. ACTIVE
 
@@ -100,7 +100,7 @@ This directory contains user supplied platform scripts.  LEAP supports many diff
 As part of the LEAP installation, LEAP provides several example scripts.  The VC707 script is located here: source:tools/platforms/leap-fpga-ctrl/scripts/VC707.example 
 
 You can find detailed information about how to fill in the platform scripts here:
-*[[platforms:ML605_and_VC707_PCIE_Troubleshooting|ML605 and VC707]]
+*[[ML605 and VC707|platforms:ML605_and_VC707_PCIE_Troubleshooting]]
 
 Platform control scripts may perform activities at @program@, @activate@, or @deactivate@.  These scripts contain a number of system-specific variables which must be determined by the programmer for a specific system or class of systems. 
 
@@ -125,7 +125,7 @@ h2. Troubleshooting
 
 h3. Programming Issues
 
-Xilinx and Altera require some driver setup to enable device programming.  A list of programming cable help pages can be found [[Programming the FPGA|here]]. 
+Xilinx and Altera require some driver setup to enable device programming.  A list of programming cable help pages can be found [[here|Programming the FPGA]]. 
 
 h3. FPGAs left in an unclean state
 

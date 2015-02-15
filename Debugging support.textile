@@ -31,4 +31,4 @@ Scanning may also be triggered during a run using LEAP's live file system.  By d
 
 h2. STDIO / printf
 
-LEAP's [[STDIO]] service can be used for debugging with print statements.  This service is available both on hardware and in simulation.  A special STDIO node, mkStdIO_Debug() is provided that can be enabled by the STDIO_ENABLE_DEBUG AWB parameter.  See the [[STDIO#Debugging|debugging section of STDIO]] for details.
+LEAP's [[debugging section of STDIO|STDIO]] service can be used for debugging with print statements.  This service is available both on hardware and in simulation.  A special STDIO node, mkStdIO_Debug() is provided that can be enabled by the STDIO_ENABLE_DEBUG AWB parameter.  See the [[STDIO#Debugging]] for details.
