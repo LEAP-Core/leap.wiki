@@ -4,7 +4,7 @@ This page links to other wikipages which cover programming topics.
 
 h2. Xilinx
 
-* [[ML605 and VC707|leap-platforms:ML605_and_VC707]]
+* [[ML605 and VC707|https://github.com/LEAP-Core/leap-platforms/wiki/ML605-and-VC707]]
 
 h2. Altera
 
