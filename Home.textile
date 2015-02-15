@@ -52,13 +52,12 @@ h2. Documents
 
 Papers:
 
-* document#26
-* document#22
-* document#3
-* document#15
-* document#28
-* document#25
-
+* [[LEAP Overview|https://github.com/LEAP-FPGA/leap-documentation/blob/master/docs/papers/201409-FPL-LEAP-Overview.pdf]]
+* [[LEAP Soft Connections|https://github.com/LEAP-FPGA/leap-documentation/blob/master/docs/papers/201409-FPL-LEAP-Overview.pdf]]
+* [[LEAP Scratchpads|https://github.com/LEAP-FPGA/leap-documentation/blob/master/docs/papers/201409-FPL-LEAP-Overview.pdf]]
+* [[LEAP Multi-FPGA|https://github.com/LEAP-FPGA/leap-documentation/blob/master/docs/papers/201409-FPL-LEAP-Overview.pdf]]
+* [[LEAP Scratchpad Prefetcher|https://github.com/LEAP-FPGA/leap-documentation/blob/master/docs/papers/201409-FPL-LEAP-Overview.pdf]]
+* [[LEAP Coherent Scratchpads|https://github.com/LEAP-FPGA/leap-documentation/blob/master/docs/papers/201409-FPL-LEAP-Overview.pdf]]
 
 Talks:
 * "LEAP overview slides":http://asim.csail.mit.edu/redmine/attachments/148/201306_HAsim_ISCA_04_LEAP.pptx
