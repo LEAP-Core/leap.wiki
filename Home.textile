@@ -50,18 +50,7 @@ A basic tutorial for running a LEAP program can be found [[here|LEAP Tutorial]].
 
 h2. Documents
 
-Papers:
-
-* document#26
-* document#22
-* document#3
-* document#15
-* document#28
-* document#25
-
-
-Talks:
-* "LEAP overview slides":http://asim.csail.mit.edu/redmine/attachments/148/201306_HAsim_ISCA_04_LEAP.pptx
+LEAP [[papers|https://github.com/LEAP-FPGA/leap-documentation/wiki/Papers]] and [[talks|https://github.com/LEAP-FPGA/leap-documentation/wiki/Talks]].
 
 Doxygen:
 * "Automatically generated":http://asim.csail.mit.edu/redmine/projects/leap/embedded/index.html from LEAP sources
