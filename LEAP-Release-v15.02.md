@@ -16,6 +16,10 @@ The following core packages are included in this release:
 * [leap-platforms](https://github.com/LEAP-Core/leap-platforms/tree/v15.02) - board support libraries.
 * [leap-multifpga](https://github.com/LEAP-Core/leap/tree/v15.02) - support for heterogeneous and multiple-FPGA systems.
 
+# Virtual Machine
+
+Kick the tires with a [[virtual machine|VirtualBoxImages]]
+
 # Installation on Ubuntu 14.04
 
 Debian packages are provided as a convenience.  
