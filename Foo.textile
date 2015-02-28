@@ -1,3 +1,0 @@
-h1. Foo
-
-!{width:50%}model-hierarchy.png(foobz)!
