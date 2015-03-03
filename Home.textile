@@ -1,6 +1,14 @@
 h1. LEAP
 
-LEAP, which stands for Latency-insensitive Environment for Application Programming, is a set of tools and FPGA operating system style services that provide a platform for the development of FPGA-based applications.  To get started with LEAP, you need AWB. Documentation and *installation instructions* are [[here|https://github.com/AWB-Tools/awb/wiki//]]. The examples on that page are all LEAP based designs. If you are feeling lazy, VirtualBox images can be downloaded [[here|VirtualBoxImages]].
+The Latency-insensitive Environment for Application Programming (LEAP) is a set of modules that provide a convenient platform for the development of FPGA-based applications.  To get started with LEAP, you need AWB. Documentation and *installation instructions* are [[here|https://github.com/AWB-Tools/awb/wiki//]]. The examples on that page are all LEAP based designs. If you are feeling lazy, VirtualBox images can be downloaded [[here|VirtualBoxImages]].
+
+h2. Releases
+
+The latest LEAP release is version [[15.02|LEAP-Release-v15.02]]. Debian packages are available for Ubuntu 14.04 "Trusty".
+
+h2. Publications
+
+LEAP [[papers|Papers]] and [[talks|Talks]].
 
 h2. LEAP facilities
 
